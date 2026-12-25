@@ -1,0 +1,12 @@
+{
+  "configs": [
+    {
+      "file": "my cfg.json",
+      "id": 1,
+      "name": "my cfg",
+      "updated_at": "1798131938"
+    }
+  ],
+  "lua": [],
+  "next_id": 2
+}

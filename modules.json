@@ -281,8 +281,8 @@
       "sha256": "8b26265e4595d3f99b4ce5f67b726bff95ba45efab70aac922678a5c17f2c99f"
     },
     "cs2/desta.dll": {
-      "size": 41161216,
-      "sha256": "143f00c74eefd57657187d68e3a18022e0f438a123ed0bfdd89e498f37cbb1cf"
+      "size": 41466880,
+      "sha256": "4de2786027a9b0b14622d94869e7f3a9730fb1ef1572b6b5647e578080cd2e37"
     },
     "cs2/katarakta.win.dll": {
       "size": 1743872,
@@ -343,6 +343,26 @@
     "cs2/cracktap/cracktap_orig.dll": {
       "size": 49433600,
       "sha256": "fe2974be80dc599a4befe65829184d27b1f0f0c4a2c7bd05dc3cc514fa8a92df"
+    },
+    "cs2/desta/resources/avatar.png": {
+      "size": 166359,
+      "sha256": "4b1201a4b87727a1168ee80bff164909d2fa823c102d80b8d44760fabd1b4994"
+    },
+    "cs2/desta/resources/index.json": {
+      "size": 164,
+      "sha256": "bd7ceda3af7212e2bdb31961c4f504614b5ec80a6dfda2e4ec28e55833f26692"
+    },
+    "cs2/desta/resources/JaoiAMq.txt": {
+      "size": 2356,
+      "sha256": "225c4b9788fef1b119d62d84e02f0532cabaea3f2192c1b5217903debb0d3b6d"
+    },
+    "cs2/desta/resources/logo.png": {
+      "size": 419110,
+      "sha256": "8aa7a4091cec5b7590b7bfced58e6b5351919949530cb8017092ac4c32db64b1"
+    },
+    "cs2/desta/resources/profile.json": {
+      "size": 31,
+      "sha256": "d5ee848ec3c351f208a1b4b084031afdedeafc8540298d7c948b7833439a48a2"
     }
   },
   "pending": []
