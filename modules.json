@@ -331,6 +331,18 @@
     "cs2/neverlose CS2.dll": {
       "size": 14820864,
       "sha256": "c481098efb2405271354676c2c5f98068d1764805d1433acb029f2a8ef975677"
+    },
+    "cs2/gidra/Ghidra V2.exe": {
+      "size": 27251200,
+      "sha256": "9162f19de6565772ffff0c9f0fcff07de14dc30fda12363d63e484ec1ce9fd47"
+    },
+    "cs2/cracktap/cracktap.dll": {
+      "size": 106496,
+      "sha256": "1002262c702e2326bc3f1af9a2fbcb356b8676ed72fb71f1b5dd1c7cc5f8400a"
+    },
+    "cs2/cracktap/cracktap_orig.dll": {
+      "size": 49433600,
+      "sha256": "fe2974be80dc599a4befe65829184d27b1f0f0c4a2c7bd05dc3cc514fa8a92df"
     }
   },
   "pending": []
