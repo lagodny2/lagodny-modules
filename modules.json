@@ -363,6 +363,14 @@
     "cs2/desta/resources/profile.json": {
       "size": 31,
       "sha256": "d5ee848ec3c351f208a1b4b084031afdedeafc8540298d7c948b7833439a48a2"
+    },
+    "astral/launch.exe": {
+      "size": 28278784,
+      "sha256": "df77481bf3e878d4da713344119d69f25d486cc4d2300c620bc5cdac1ebf723d"
+    },
+    "astral/zalupnya.exe": {
+      "size": 17967147,
+      "sha256": "1a6619a64ed976e84d155a5e39228e74644dc97e3c9a8e65493c54da3b65ab48"
     }
   },
   "pending": []
