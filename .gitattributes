@@ -1,3 +1,4 @@
 * -text
 *.dll binary
 *.exe binary
+cs2/fatality/*.exe filter=lfs diff=lfs merge=lfs -text
