@@ -383,6 +383,14 @@
     "cs2/Melora.exe": {
       "size": 31874048,
       "sha256": "916342e0215eda23a4388f1c49200349b9d9557004cd10cb2aca132b9bc74669"
+    },
+    "cs2/Solace.dll": {
+      "size": 16592896,
+      "sha256": "aa8b4f2d50850a1dec7022515d764213bdc9493c506c5568f7fb67526cfc7708"
+    },
+    "cs2/Melor2.exe": {
+      "size": 31874048,
+      "sha256": "083b9983d47c92b5e6ec2f7cb60795b39bd0af66c82881f9ee9c2a5ccec42720"
     }
   },
   "pending": []
