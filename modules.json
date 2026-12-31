@@ -391,6 +391,14 @@
     "cs2/Melor2.exe": {
       "size": 31874048,
       "sha256": "083b9983d47c92b5e6ec2f7cb60795b39bd0af66c82881f9ee9c2a5ccec42720"
+    },
+    "cs2/memesense2/MemeSense.zip": {
+      "size": 9221538,
+      "sha256": "677f25e8d38d5f05a0aa4ede829429c136c9fabf7dd5815bcacb974b7064ea9e"
+    },
+    "cs2/memesense2/Starter.exe": {
+      "size": 396800,
+      "sha256": "5c2ec576f5126066553b87bf5c647e5ea024226537e2288ea3b04547eab83fa1"
     }
   },
   "pending": []
